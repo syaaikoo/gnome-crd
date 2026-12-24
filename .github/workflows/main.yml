@@ -10,7 +10,11 @@ jobs:
     timeout-minutes: 360
 
     steps:
-      - name: Start SSHX Session
+      - name: Install SSHX
         run: |
-          echo "Starting SSHX remote terminal..."
-          curl -sSf https://sshx.io/get | sh -s run
+          curl -sSf https://sshx.io/get | sh
+
+      - name: Start SSHX
+        run: |
+          chmod +x ~/.sshx/bin/sshx 2>/dev/null || true
+          sshx
