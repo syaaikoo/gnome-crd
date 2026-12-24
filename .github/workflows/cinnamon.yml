@@ -71,7 +71,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: sengi-basic-8-ubuntu-2404
+    runs-on: sengi-premium-8-ubuntu-2404
     timeout-minutes: 360
 
     steps:
